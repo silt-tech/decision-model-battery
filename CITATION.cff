@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite them as below."
+type: dataset
+title: "Decision Model Battery: results, release 2026-11-22"
+authors:
+  - name: "SILT — Sentient Index Labs & Technology"
+date-released: "2026-11-22"
+version: "1.0"
+url: "https://silt.science/decision-models"
+license: CC-BY-4.0

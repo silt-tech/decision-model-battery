@@ -1,0 +1,11 @@
+kind,model,maker,accuracy,accuracy_ci_low,accuracy_ci_high,calibration_error_ece,ece_ci_low,ece_ci_high,calibration_verdict,brier,questions_scored,measured,how_run
+decision model,pplx-decider v1.1 27B,Perplexity,0.9473,0.9308,0.9638,0.0256,0.0139,0.0436,ECE upper 95% bound 0.044 ≤ 0.05: consistent with the calibration claim,0.0437,2391,2026-10-11,rented GPU
+decision model,OpenAI Decisions,OpenAI,0.8796,0.8557,0.9018,0.0337,0.0262,0.0627,"ECE 95% CI [0.026, 0.063] spans 0.05: inconclusive",0.098,2343,2026-10-11,maker's API
+decision model,Jev,TypeSafe,0.864,0.8399,0.887,0.0518,0.0338,0.0719,"ECE 95% CI [0.034, 0.072] spans 0.05: inconclusive",0.0962,2389,2026-10-11,maker's API
+decision model,OpenDecider small,independent developer,0.8404,0.8108,0.8654,0.0791,0.0612,0.104,ECE lower 95% bound 0.061 > 0.05: calibration claim not supported on these items,0.1226,2349,2026-10-11,run locally
+decision model,Gemini Decisions,Google,0.8248,0.7985,0.8515,0.0436,0.0283,0.0683,"ECE 95% CI [0.028, 0.068] spans 0.05: inconclusive",0.1105,2397,2026-11-19,maker's API
+decision model,GLiNER2.5-Decide,Fastino,0.6971,0.6675,0.7272,0.0821,0.0584,0.1153,ECE lower 95% bound 0.058 > 0.05: calibration claim not supported on these items,0.1908,2397,2026-10-11,run locally
+decision model,strands-decider 2B,AWS (Strands Agents),0.6633,0.6282,0.6975,0.1294,0.1006,0.1588,ECE lower 95% bound 0.101 > 0.05: calibration claim not supported on these items,0.1885,2397,2026-10-11,run locally
+decision model,Laya,Convai Innovations,0.6479,0.6148,0.6812,0.0512,0.0291,0.0862,"ECE 95% CI [0.029, 0.086] spans 0.05: inconclusive",0.2244,2394,2026-10-11,run locally
+reference (general-purpose model),"DeepSeek V4 Flash (Jev study, collected 2026-10-09/10)",,0.9465,0.9307,0.9612,0.0352,0.0226,0.0502,"ECE 95% CI [0.023, 0.050] spans 0.05: inconclusive",0.0461,2282,2026-10-10,—
+reference (general-purpose model),"GPT-6.1 Sol (Jev study, collected 2026-10-09/10)",,0.9508,0.9346,0.9667,0.0212,0.009,0.0356,ECE upper 95% bound 0.036 ≤ 0.05: consistent with the calibration claim,0.0353,2397,2026-10-10,—
